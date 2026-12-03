@@ -11,7 +11,7 @@
 * [アンドパッド採用サイト](https://andpad.co.jp/recruit/)
 * [TechBlog](https://tech.andpad.co.jp/)
 * [Speaker Deck](https://speakerdeck.com/andpad)
-* [会社説明資料](https://speakerdeck.com/andpad_hr88/andpad-hui-she-shuo-ming-zi-liao)
+* [会社説明資料](https://speakerdeck.com/andpad/andpad-engineering-hiring-deck)
 * [ANDPAD TECH TALK](https://tech.andpad.co.jp/entry/2021/10/01/180000)
 * [エンジニアインタビュー](https://www.wantedly.com/stories/s/ANDPAD_Engineers)
 
