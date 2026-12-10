@@ -9,9 +9,10 @@
 ### 自社運営メディア
 * [エンジニア採用サイト](https://engineer.andpad.co.jp/)
 * [アンドパッド採用サイト](https://andpad.co.jp/recruit/)
+* [エンジニア・開発職向け 会社説明資料](https://speakerdeck.com/andpad/andpad-engineering-hiring-deck)
+* [全職種向け 会社説明資料](https://speakerdeck.com/andpad_hr88/26-11-kabushikigaisha-ando-paddo-saiyou-deck)
 * [TechBlog](https://tech.andpad.co.jp/)
 * [Speaker Deck](https://speakerdeck.com/andpad)
-* [会社説明資料](https://speakerdeck.com/andpad_hr88/andpad-hui-she-shuo-ming-zi-liao)
 * [ANDPAD TECH TALK](https://tech.andpad.co.jp/entry/2021/10/01/180000)
 * [エンジニアインタビュー](https://www.wantedly.com/stories/s/ANDPAD_Engineers)
 
@@ -21,6 +22,7 @@
 * [ANDPAD Advent Calendar 2023](https://qiita.com/advent-calendar/2023/andpad)
 * [ANDPAD Advent Calendar 2024](https://qiita.com/advent-calendar/2024/andpad)
 * [ANDPAD Advent Calendar 2025](https://qiita.com/advent-calendar/2025/andpad)
+* [ANDPAD Advent Calendar 2026](https://qiita.com/advent-calendar/2026/andpad)
 
 ### カンファレンス
 * [hasumikin と youchan 、シニアな Rubyist 二人がアンドパッドを選んだ理由](https://www.wantedly.com/companies/andpad/post_articles/965623)
